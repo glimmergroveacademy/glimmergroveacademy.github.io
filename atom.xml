@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>拾光中文学校</title>
+  
+  <subtitle>课后托管、中文学习、拓展</subtitle>
+  <link href="https://glimmergroveacademy.com/atom.xml" rel="self"/>
+  
+  <link href="https://glimmergroveacademy.com/"/>
+  <updated>2026-09-13T05:34:37.792Z</updated>
+  <id>https://glimmergroveacademy.com/</id>
+  
+  <author>
+    <name>拾光中文学校</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>拾光中文学校</title>
+    <link href="https://glimmergroveacademy.com/2026/07/18/hello-world/"/>
+    <id>https://glimmergroveacademy.com/2026/07/18/hello-world/</id>
+    <published>2026-07-18T14:00:00.000Z</published>
+    <updated>2026-09-13T05:34:37.792Z</updated>
+    
+    <content type="html"><![CDATA[<h2 id="拾光中文学校"><a href="#拾光中文学校" class="headerlink" title="拾光中文学校"></a>拾光中文学校</h2><p>欢迎来到拾光中文学校。我们正在为奥斯汀和 Round Rock 周边家庭筹备一个温暖、有结构的课后中文与拓展项目。</p><p>请访问首页、课程项目、团队成员、加入我们和联系我们页面，了解当前信息。</p><p><a href="/">返回首页</a></p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;h2 id=&quot;拾光中文学校&quot;&gt;&lt;a href=&quot;#拾光中文学校&quot; class=&quot;headerlink&quot; title=&quot;拾光中文学校&quot;&gt;&lt;/a&gt;拾光中文学校&lt;/h2&gt;&lt;p&gt;欢迎来到拾光中文学校。我们正在为奥斯汀和 Round Rock 周边家庭筹备一个温暖、有结构的课后中文与拓展</summary>
+      
+    
+    
+    
+    
+    <category term="拾光中文学校" scheme="https://glimmergroveacademy.com/tags/%E6%8B%BE%E5%85%89%E4%B8%AD%E6%96%87%E5%AD%A6%E6%A0%A1/"/>
+    
+    <category term="课后项目" scheme="https://glimmergroveacademy.com/tags/%E8%AF%BE%E5%90%8E%E9%A1%B9%E7%9B%AE/"/>
+    
+  </entry>
+  
+</feed>
